@@ -1,0 +1,11 @@
+# Design source material (not part of the deployed site)
+*.docx
+*.jpeg
+*.jpg
+
+# OS / editor cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+*.log

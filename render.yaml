@@ -1,0 +1,22 @@
+# Render Blueprint — static site for Ishta
+# Docs: https://render.com/docs/static-sites
+services:
+  - type: web
+    name: ishta
+    runtime: static
+    # No build step — plain HTML/CSS/JS served as-is.
+    buildCommand: ""
+    # Repository root contains index.html, so publish the root directory.
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+    routes:
+      # Serve index.html for the root path.
+      - type: rewrite
+        source: /
+        destination: /index.html
