@@ -3,6 +3,10 @@
 *.jpeg
 *.jpg
 
+# ...but DO include site assets (logo, images used by the pages)
+!assets/
+!assets/**
+
 # OS / editor cruft
 Thumbs.db
 Desktop.ini

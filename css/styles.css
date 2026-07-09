@@ -108,6 +108,7 @@ section { position: relative; }
 
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand-mark { width: 40px; height: 40px; flex: none; }
+.brand-logo { height: 54px; width: auto; display: block; mix-blend-mode: multiply; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
 .brand-name { font-family: var(--font-head); font-size: 1.55rem; color: var(--saffron); letter-spacing: .5px; }
 .brand-tag  { font-size: .62rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
@@ -286,6 +287,7 @@ section { position: relative; }
 }
 @media (max-width: 720px) {
   .nav-toggle { display: flex; }
+  .brand-logo { height: 44px; }
   .site-nav {
     position: fixed; inset: 76px 0 auto 0; flex-direction: column; align-items: stretch;
     background: var(--ivory); padding: 16px 24px 26px; gap: 4px; border-bottom: 1px solid rgba(201,169,106,.35);
