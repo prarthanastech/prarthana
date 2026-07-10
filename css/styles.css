@@ -273,6 +273,41 @@ section { position: relative; }
 .footer-bottom { border-top: 1px solid rgba(231,211,172,.15); padding-top: 22px; text-align: center; font-size: .88rem; color: var(--sandal-deep); }
 .footer-bottom .tagline { color: var(--turmeric); font-family: var(--font-head); font-size: 1.05rem; margin-bottom: 6px; }
 
+/* ---------- Blog / Journal ---------- */
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.post-card { display: flex; flex-direction: column; background: #fff; border: 1px solid rgba(201,169,106,.3); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm); transition: transform .25s ease, box-shadow .25s ease; }
+.post-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+.post-thumb { height: 168px; background: var(--gradient-warm); color: #fff; display: grid; place-items: center; font-size: 3.2rem; position: relative; }
+.post-thumb::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 50% 30%, rgba(255,236,180,.35), transparent 60%); }
+.post-cat { text-transform: uppercase; letter-spacing: 2px; font-size: .72rem; font-weight: 600; color: var(--saffron); margin-bottom: 8px; }
+.post-body { padding: 26px; display: flex; flex-direction: column; flex: 1; }
+.post-body h2, .post-body h3 { margin-bottom: 10px; }
+.post-body p { color: var(--muted); font-size: .97rem; flex: 1; }
+.post-meta { margin-top: 16px; font-size: .82rem; color: var(--muted); }
+.read-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; color: var(--saffron); font-weight: 600; font-size: .95rem; transition: gap .2s ease; }
+.read-more:hover { gap: 11px; }
+
+/* featured (latest) post — horizontal */
+.featured-post { display: grid; grid-template-columns: 1fr 1.25fr; background: #fff; border: 1px solid rgba(201,169,106,.3); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-md); }
+.featured-post .post-thumb { height: 100%; min-height: 300px; font-size: 4.6rem; }
+.featured-post .post-body { padding: 42px; }
+
+/* ---------- Article ---------- */
+.article { max-width: 770px; margin: 0 auto; }
+.article .post-lead { font-size: 1.22rem; color: var(--ink); line-height: 1.75; margin-bottom: 26px; }
+.article h2 { margin: 42px 0 14px; }
+.article h3 { color: var(--saffron); margin: 30px 0 10px; }
+.article p { margin-bottom: 18px; }
+.article ul { margin: 0 0 22px; }
+.article ul li { position: relative; padding-left: 30px; margin-bottom: 12px; color: var(--ink); }
+.article ul li::before { content: "🪔"; position: absolute; left: 0; top: 0; font-size: .9rem; }
+.article strong { color: var(--maroon); font-weight: 600; }
+.article .divider { display: flex; align-items: center; justify-content: center; gap: 14px; color: var(--turmeric-deep); margin: 38px 0; }
+.article .divider::before, .article .divider::after { content: ""; height: 1px; width: min(120px, 26vw); background: linear-gradient(90deg, transparent, var(--sandal-deep)); }
+.article .divider::after { background: linear-gradient(90deg, var(--sandal-deep), transparent); }
+.post-hero-meta { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-top: 16px; color: #fff5e2; font-size: .9rem; }
+.post-hero-meta span { display: inline-flex; align-items: center; gap: 6px; }
+
 /* ---------- Reveal animation ---------- */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
 .reveal.in { opacity: 1; transform: none; }
@@ -298,8 +333,13 @@ section { position: relative; }
   .site-nav a { padding: 12px 14px; }
   .site-nav a.nav-cta { margin-left: 0; text-align: center; margin-top: 6px; }
 }
+@media (max-width: 900px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) {
+  .featured-post { grid-template-columns: 1fr; }
+  .featured-post .post-thumb { min-height: 200px; }
+}
 @media (max-width: 560px) {
-  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .grid-2, .grid-3, .blog-grid { grid-template-columns: 1fr; }
   .footer-top { grid-template-columns: 1fr; }
   .event-card { flex-direction: column; align-items: flex-start; }
 }
