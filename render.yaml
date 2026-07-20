@@ -1,8 +1,8 @@
-# Render Blueprint — static site for Ishta
+# Render Blueprint — static site for Prarthanas
 # Docs: https://render.com/docs/static-sites
 services:
   - type: web
-    name: ishta
+    name: prarthanas
     runtime: static
     # No build step — plain HTML/CSS/JS served as-is.
     buildCommand: ""
