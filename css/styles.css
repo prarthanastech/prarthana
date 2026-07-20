@@ -108,7 +108,7 @@ section { position: relative; }
 
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand-mark { width: 40px; height: 40px; flex: none; }
-.brand-logo { height: 100px; width: auto; display: block; mix-blend-mode: multiply; }
+.brand-logo { height: 104px; width: auto; display: block; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
 .brand-name { font-family: var(--font-head); font-size: 1.55rem; color: var(--saffron); letter-spacing: .5px; }
 .brand-tag  { font-size: .62rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
